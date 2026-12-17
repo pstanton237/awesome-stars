@@ -3243,7 +3243,7 @@
 - [paraschopra/make-pages-interactive](https://github.com/paraschopra/make-pages-interactive) - 
 - [AIchovy/vibe-observer](https://github.com/AIchovy/vibe-observer) - Claude Code Tracer & Observer
 - [rockorager/comview](https://github.com/rockorager/comview) - the best diff viewer ever made
-- [himomohi/AirTranslate](https://github.com/himomohi/AirTranslate) - AirTranslate macOS app
+- [himomohi/AirTranslate](https://github.com/himomohi/AirTranslate) - Open-source live captions and translation for any audio playing on your Mac.
 - [tolimarchuk/goalbuddy](https://github.com/tolimarchuk/goalbuddy) - A better /goal for Codex and Claude Code
 - [snarktank/ralph](https://github.com/snarktank/ralph) - Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.
 - [fivetaku/insane-search](https://github.com/fivetaku/insane-search) - Auto-bypass for blocked websites in Claude Code — Phase 0→3 adaptive scheduler, no API keys
